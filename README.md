@@ -8,6 +8,7 @@ You can use it for whatever you want.
 - Ethiopia (0.003%, 2/60000)
 - France (0.04%, 1/2600)
 - India (0.001%, 3/300000)
+- Pakistan (0.0002%, 1/600000)
 - Saudi Arabia (0.002%, 2/100000)
 - South Africa (0.1%, 1/1000)
 - United States of America (2.4%, 71/3000)*
